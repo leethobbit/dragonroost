@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** It has been replaced by
+> [Open Rescue](https://github.com/leethobbit/open-rescue), a rewrite that covers everything Dragonroost did
+> and much more (a species care library, medical scheduling, a volunteer calendar, donations, reports) and runs
+> as a single program on Windows without Docker. This repository stays up, read-only, for reference.
+
 <div align="center">
     <img src="dragonroost/static/images/favicons/dragonroost_banner_light.png" width="auto" alt="Dragonroost Logo">
 </div>
